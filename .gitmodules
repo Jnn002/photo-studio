@@ -1,0 +1,6 @@
+[submodule "photography-studio-api"]
+	path = photography-studio-api
+	url = git@github.com:Jnn002/photo_api.git
+[submodule "photography-studio-web"]
+	path = photography-studio-web
+	url = git@github.com:Jnn002/photo-web.git
